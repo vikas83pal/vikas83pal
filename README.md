@@ -1,100 +1,108 @@
-# Hi, I'm Vikas Pal 👋
+# Hi, I'm Vikas Pal
 
-### AI-Native Forward Deployed Engineer | AI Engineering | Backend Systems | Distributed Systems
+### AI-Native Forward Deployed Engineer | Applied AI | Backend Engineering | Distributed Systems
 
-\<p align="center">   \<a href="[https://github.com/vikas83pal](https://github.com/vikas83pal)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/vikas-pal-b91067254/](https://www.linkedin.com/in/vikas-pal-b91067254/)">LinkedIn\</a> •   \<a href="[https://vikas83.netlify.app](https://vikas83.netlify.app)">Portfolio\</a> •   \<a href="mailto\:vikas83pal\@gmail.com">Email\</a> \</p>
-
----
-
-## About Me
-
-I'm a **Forward Deployed Engineer (FDE)** focused on bridging the gap between business problems and engineering solutions.
-
-I enjoy working on ambiguous, real-world problems, translating requirements into technical solutions, and building intelligent applications using **AI, LLMs, agentic workflows, and scalable backend systems**.
-
-My engineering interests span:
-
-- **AI Engineering:** Generative AI, LLM applications, RAG, Agentic AI, AI-powered automation.
-- **Backend Engineering:** Python, FastAPI, Java, Spring Boot, REST APIs, WebSockets.
-- **Systems Engineering:** C++, concurrency, multithreading, networking, distributed systems.
-- **Solution Architecture:** System design, API integration, scalable and reliable architectures.
-- **Applied Machine Learning:** Model development, data processing, and intelligent automation.
-
-I enjoy taking ideas from problem discovery and technical design to implementation and deployment.
+[GitHub](https://github.com/vikas83pal) • [LinkedIn](https://www.linkedin.com/in/vikas-pal-b91067254/) • [Portfolio](https://vikas83.netlify.app) • [Email](mailto:vikas83pal@gmail.com)
 
 ---
 
-## Tech Stack
+## Professional Summary
 
-**Languages:** C++ · Python · Java · C
+Forward Deployed Engineer with a background in software engineering, backend development, and applied AI. Focused on developing AI-enabled applications, implementing backend services, and integrating intelligent capabilities into software solutions.
 
-**AI & Machine Learning:** LLMs · Generative AI · RAG · Agentic AI · PyTorch · TensorFlow · Scikit-learn
-
-**Backend & APIs:** FastAPI · Spring Boot · REST APIs · WebSockets · Microservices
-
-**Systems & Architecture:** System Design · Distributed Systems · Multithreading · Networking · Linux
-
-**Databases & Messaging:** PostgreSQL · MySQL · MongoDB · Redis · Apache Kafka
-
-**Cloud & DevOps:** AWS · Docker · Kubernetes · Git · CI/CD
+Technical expertise includes Python, FastAPI, Java, C++, REST APIs, and system design, with a focus on Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI.
 
 ---
 
-## Highlights
+## Technical Skills
 
-- Forward Deployed Engineering (FDE) Training — AI & Advanced ML
-- Google Summer of Code Contributor
-- Research Intern — IIT Hyderabad
-- Flipkart GRID 7.0 Semi-Finalist
-- 700+ DSA Problems Solved
-- GeeksforGeeks Institute Rank
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, C++, Java, C |
+| AI & Machine Learning | Generative AI, LLMs, RAG, Agentic AI, PyTorch, TensorFlow, Scikit-learn |
+| Backend Development | FastAPI, Spring Boot, REST APIs, WebSockets |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis |
+| Messaging & Distributed Systems | Apache Kafka, Distributed Systems, Multithreading |
+| Software Engineering | Data Structures & Algorithms, OOP, System Design, Networking |
+| Tools & Platforms | Git, Docker, Linux, AWS, Kubernetes |
+
+---
+
+## Professional Experience
+
+### Forward Deployed Engineering (FDE) Training
+
+**Tata Consultancy Services**
+
+- Completed specialized training in Forward Deployed Engineering with a focus on advanced AI/ML and software engineering.
+- Developed backend components using Python and FastAPI.
+- Implemented application workflows for a Patient Journey and Care Coordination solution.
+- Contributed to the implementation of an AI agent feature.
+
+### Research Intern
+
+**Indian Institute of Technology Hyderabad**
+
+- Worked on machine learning research and software engineering.
+- Developed Python-based code analysis and processing workflows.
+- Worked on algorithm optimization for autonomous systems.
 
 ---
 
 ## Featured Projects
 
-### AI-Powered Patient Journey & Care Coordination
+### 1. Patient Journey and Care Coordination
 
-**Python · FastAPI · AI · Agentic Workflows**
+**Python | FastAPI | AI/ML**
 
-- Developing a healthcare application focused on patient journey management and care coordination.
-- Implementing backend services and APIs using FastAPI.
-- Exploring AI-driven capabilities to improve patient workflows and coordination.
+- Implemented backend functionality for patient registration, appointment management, and care coordination.
+- Developed application workflows using Python and FastAPI.
+- Contributed to an AI agent feature for the healthcare application.
 
-### AI-Powered Script Generation
+### 2. AI-Powered Script Generation
 
-**Python · GPT-2 · LLaMA · Hugging Face · Gradio**
+**Python | GPT-2 | LLaMA | Hugging Face | Gradio**
 
-- Developed an LLM-powered script generation application.
-- Fine-tuned language models on domain-specific datasets.
-- Built an interactive interface for AI-powered text generation.
+- Developed a text-generation application using transformer-based language models.
+- Fine-tuned language models using domain-specific datasets.
+- Integrated an interactive application interface using Gradio.
 
-### Order Book & Matching Engine
+### 3. Order Book and Matching Engine
 
-**C++ · Data Structures · Systems Programming**
+**C++ | Data Structures | Algorithms**
 
-- Exploring market microstructure and order matching algorithms.
-- Focused on performance-oriented programming and efficient data structures.
+- Implemented order-matching logic for a market simulation application.
+- Applied efficient data structures and algorithms to order processing.
+- Focused on performance-oriented C++ programming.
 
-### Real-Time Distributed Systems
+### 4. Real-Time Distributed Application
 
-**Java · Spring Boot · WebSockets · Apache Kafka**
+**Java | Spring Boot | WebSockets | Apache Kafka**
 
-- Built real-time event-driven backend components.
-- Explored asynchronous communication, concurrent processing, and scalable backend architecture.
-
----
-
-## Engineering Philosophy
-
-I believe great engineering starts with understanding the problem, not choosing the technology.
-
-**Discover → Design → Build → Integrate → Deploy**
+- Developed backend components for real-time communication.
+- Implemented event-driven processing using Apache Kafka and WebSockets.
+- Applied concurrent processing and backend architecture concepts.
 
 ---
 
-\<div align="center">
+## Achievements
 
-### Turning Real-World Problems into Intelligent Engineering Solutions.
+- Google Summer of Code Contributor
+- Flipkart GRID 7.0 Semi-Finalist
+- Research Intern — IIT Hyderabad
+- Solved 700+ Data Structures and Algorithms Problems
+- GeeksforGeeks Institute Rank
 
-\</div>
+---
+
+## Areas of Focus
+
+- AI Engineering and Agentic AI
+- Large Language Models and RAG
+- Backend Engineering and API Development
+- Distributed Systems and System Design
+- C++ and Performance-Oriented Programming
+
+---
+
+**AI Engineering | Backend Systems | Scalable Software**
